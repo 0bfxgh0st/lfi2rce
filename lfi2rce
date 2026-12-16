@@ -125,7 +125,7 @@ def bind(attacker_port):
 			except Exception:
 				exit(1)
 			sys.stdout.flush()
-			sys.stdout.write(data.decode('latin-1'))
+			sys.stdout.write(data.decode('utf-8'))
 			sys.stdout.flush()
 	t = threading.Thread(target=recv)
 	t.start()
